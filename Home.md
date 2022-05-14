@@ -1,1 +1,23 @@
 Welcome to the TheSecretLifeOfPrograms_GroupStudy-1 wiki!
+<img width="329" alt="image" src="https://user-images.githubusercontent.com/91880235/168408941-22473565-acae-4ab3-9aa5-fe1b8d3fca3c.png">
+
+<img width="329" alt="image" src="https://user-images.githubusercontent.com/91880235/168408930-158a5ec7-cf95-4ad5-ab89-7725437d9696.png">
+
+<img width="475" alt="image" src="https://user-images.githubusercontent.com/91880235/168409921-0874e22c-ede1-46a6-9d8d-11081f26cd56.png">
+
+<img width="530" alt="image" src="https://user-
+images.githubusercontent.com/91880235/168410140-fd5aa4f0-725a-4e3c-b804-82aaaac7ad4f.png">
+
+<img width="530" alt="image" src="https://user-images.githubusercontent.com/91880235/168410186-c7a024dd-9e82-4801-8725-1ab3e8e5c9af.png">
+
+<img width="208" alt="image" src="https://user-images.githubusercontent.com/91880235/168410372-277c1a3a-9a12-458f-985a-2bef47962903.png">
+
+<img width="383" alt="image" src="https://user-images.githubusercontent.com/91880235/168410410-f54e1a35-4a3d-4143-b7aa-8dc2d9ad3ce1.png">
+
+<img width="194" alt="image" src="https://user-images.githubusercontent.com/91880235/168410429-657b1428-e37a-4f44-bba0-36968ea8c896.png">
+
+<img width="310" alt="image" src="https://user-images.githubusercontent.com/91880235/168410434-63444fbe-abe2-4965-a40e-cc15adb0ea05.png">
+
+<img width="295" alt="image" src="https://user-images.githubusercontent.com/91880235/168410443-9779a10b-438f-4e5a-8d3e-47dc42db2ed8.png">
+
+<img width="373" alt="image" src="https://user-images.githubusercontent.com/91880235/168410456-5cf189b6-4575-49d2-a80c-2989aeafa263.png">
