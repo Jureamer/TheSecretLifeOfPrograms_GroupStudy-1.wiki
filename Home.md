@@ -127,6 +127,11 @@ images.githubusercontent.com/91880235/168410140-fd5aa4f0-725a-4e3c-b804-82aaaac7
 
 <img width="316" alt="image" src="https://user-images.githubusercontent.com/91880235/175753712-8752ba61-db51-4c2a-a7ac-5fe2d79a36b0.png">
 
+<img width="539" alt="image" src="https://user-images.githubusercontent.com/91880235/176982809-80b48039-71a2-4198-8582-bc9ef166b7b7.png">
+
+<img width="812" alt="image" src="https://user-images.githubusercontent.com/91880235/176982817-8baa1f53-a27e-4a28-8b2e-839bf248d371.png">
+
+<img width="460" alt="image" src="https://user-images.githubusercontent.com/91880235/176983333-2cde3abd-341f-4b36-9d79-bccc6805ad91.png">
 
 
 
